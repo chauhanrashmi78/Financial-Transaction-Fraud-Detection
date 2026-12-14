@@ -18,6 +18,7 @@ Financial fraud is a major challenge in digital transactions. This project uses 
 
 - **Isolation Forest** – Detects unusual transaction patterns.
 - **Local Outlier Factor (LOF)** – Identifies transactions that differ from their nearby data points.
+- **One-Class SVM – Detects abnormal transactions by learning the boundary of normal transaction patterns.
 
 ## Project Features
 
